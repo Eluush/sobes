@@ -14,7 +14,6 @@ public class Main {
         int right = arr.length - 1;
 
         while (left < right) {
-            // Меняем местами элементы
             int temp = arr[left];
             arr[left] = arr[right];
             arr[right] = temp;
